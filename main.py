@@ -9,6 +9,9 @@ import os
 
 ENTRY = "\U0001f4b8"
 
+# Gate limit from competition.yaml: the entry must be 1..280 characters.
+assert 1 <= len(ENTRY) <= 280, "entry outside gate limits"
+
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 
 
